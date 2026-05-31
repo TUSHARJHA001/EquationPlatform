@@ -1,0 +1,134 @@
+equation-playground-v3/
+│
+├── index.html                          # App entry HTML
+├── package.json                        # Frontend dependencies + scripts
+├── tsconfig.json                       # TypeScript compiler config
+├── vite.config.ts                      # Vite + Tailwind plugin config
+├── vitest.config.ts                    # Vitest test runner config
+├── .env.example                        # Environment variable template
+├── .gitignore                          # Git ignore rules
+│
+├── README.md                           # Quick start + feature overview
+├── INSTALLATION.md                     # Step-by-step setup guide
+├── DEPLOYMENT.md                       # Deploy to Vercel, Netlify, VPS, Docker
+├── ARCHITECTURE.md                     # System design, state flow, rendering decisions
+├── REQUIREMENTS.md                     # Functional and non-functional requirements
+├── API_DOCUMENTATION.md                # Backend endpoint reference
+├── CONTRIBUTING.md                     # Development workflow + coding standards
+├── CHANGELOG.md                        # Version history (v1 → v3)
+├── LICENSE                             # MIT License
+│
+├── server/                             # Optional AI explanation backend
+│   ├── package.json                    # Server dependencies (Express, cors, dotenv)
+│   ├── tsconfig.json                   # Server TypeScript config
+│   ├── index.ts                        # Express app entry point
+│   └── routes/
+│       └── explain.ts                  # POST /api/explain → Anthropic Claude
+│
+└── src/
+    ├── main.tsx                        # React DOM render entry
+    ├── App.tsx                         # Root component — mounts MainLayout
+    ├── index.css                       # @imports all modular CSS + Tailwind
+    ├── vite-env.d.ts                   # Vite env type declarations
+    │
+    ├── types/
+    │   └── index.ts                    # All shared TypeScript interfaces
+    │                                   # Variable, Equation, SimulationModel,
+    │                                   # SimulationResult, MetricResult, GraphType,
+    │                                   # PlotlyTrace, SavedEquation, ParsedEquation, …
+    │
+    ├── styles/                         # Modular CSS system (9 files)
+    │   ├── tokens.css                  # CSS custom properties (colors, radii, shadows)
+    │   ├── base.css                    # Body, reset, ::selection, :focus-visible
+    │   ├── panels.css                  # Surface classes, scrollbars, dividers
+    │   ├── controls.css                # Buttons, inputs, sliders, tabs, badges
+    │   ├── graph.css                   # Graph container, canvas, sim-badge
+    │   ├── animations.css              # @keyframes, utility animation classes
+    │   ├── simulate.css                # Simulate-tab toolbar, mode toggle
+    │   ├── variables.css               # Variable cards, equation textarea
+    │   ├── ai-panel.css                # AI section layout + colors
+    │   ├── compare.css                 # Compare panel layout
+    │   └── workflow.css                # Model cards, metric values, section headers
+    │
+    ├── lib/                            # Pure logic, no React
+    │   ├── simulationEngine.ts         # runSimulation(), validateExpression()
+    │   ├── templates.ts                # 12 built-in SimulationModel presets
+    │   ├── exportUtils.ts              # JSON/CSV export, LZ share URL, session save
+    │   └── useHistory.ts               # Generic undo/redo React hook
+    │
+    ├── app/
+    │   ├── layout/
+    │   │   ├── MainLayout.tsx          # Root layout: LeftPanel + CenterPanel + overlays
+    │   │   ├── LeftPanel.tsx           # Sidebar: brand, equation editor, sliders, save
+    │   │   ├── CenterPanel.tsx         # 5-tab panel with animated tab bar
+    │   │   └── HistoryPanel.tsx        # Slide-out drawer: simulation history snapshots
+    │   │
+    │   └── tabs/
+    │       ├── SimulateTab.tsx         # Graph mode (Plotly) + Wave mode (Canvas)
+    │       ├── WorkflowTab.tsx         # Full simulation workflow: model selector,
+    │       │                           # variable controls, metrics, chart, export
+    │       ├── CompareTab.tsx          # Up to 4 side-by-side equation panels
+    │       ├── AITab.tsx               # AI equation explanation (4 sections)
+    │       └── LibraryTab.tsx          # Curated examples + user saved equations
+    │
+    ├── features/
+    │   │
+    │   ├── equations/
+    │   │   ├── EquationEditor.tsx      # Textarea with live validation + error display
+    │   │   ├── equationStore.ts        # Zustand: active equation, variables, saved[]
+    │   │   ├── equationParser.ts       # normalizeExpression, extractVariables, parseEquation
+    │   │   └── equationCompiler.ts     # compileExpression, sampleExpression, evaluateAt
+    │   │
+    │   ├── variables/
+    │   │   └── VariableSliders.tsx     # Slider rows for equation-mode variables
+    │   │
+    │   ├── visualization/
+    │   │   ├── GraphRenderer.tsx       # Plotly wrapper for equation graph mode
+    │   │   ├── graphStore.ts           # Zustand: graphType, range, showGrid
+    │   │   ├── uiStore.ts              # Zustand: activeTab, dialogs, simulateMode
+    │   │   ├── graphEngine.ts          # buildTraces() — dispatches to graph-type builders
+    │   │   ├── graphTypes.ts           # GRAPH_TYPES registry (17 types)
+    │   │   ├── graphTheme.ts           # getGraphTheme() — Plotly color/style config
+    │   │   ├── graphUtils.ts           # varMap, createGrid2D, evaluateGrid
+    │   │   └── graph-types/            # One file per graph type
+    │   │       ├── cartesian.ts        # y = f(x) line/scatter
+    │   │       ├── polar.ts            # r = f(θ) polar coords
+    │   │       ├── parametric.ts       # x(t), y(t) parametric
+    │   │       ├── contour.ts          # z = f(x,y) level curves
+    │   │       ├── heatmap.ts          # z = f(x,y) color map
+    │   │       ├── surface3d.ts        # z = f(x,y) 3D surface
+    │   │       ├── scatter3d.ts        # 3D parametric scatter
+    │   │       ├── mesh3d.ts           # 3D geometric mesh (torus example)
+    │   │       ├── vectorField.ts      # F(x,y) = (u,v) vector field
+    │   │       ├── waveform.ts         # Superposed sinusoids
+    │   │       ├── fourier.ts          # Fourier spectrum (DFT)
+    │   │       └── complexPlane.ts     # f(z) complex heatmap
+    │   │
+    │   ├── simulation/
+    │   │   ├── SimulationChart.tsx     # Plotly chart driven by SimulationResult
+    │   │   ├── VariableControl.tsx     # Advanced variable slider: lock, randomize, expand
+    │   │   ├── WaveSimulator.tsx       # Canvas wave animation + wave component editors
+    │   │   ├── engine/
+    │   │   │   └── waveEngine.ts       # drawWaveFrame(), evaluateWave(), WaveComponent types
+    │   │   └── models/
+    │   │       ├── simulationStore.ts  # Zustand: model, result, history, all actions
+    │   │       └── waveStore.ts        # Zustand: time, isRunning, wave components
+    │   │
+    │   ├── results/
+    │   │   ├── MetricCard.tsx          # Animated output value card (Motion)
+    │   │   ├── ResultPanel.tsx         # Equation-mode derived values strip
+    │   │   └── derivedValues.ts        # deriveResults(): intercept, max, min, slope, roots
+    │   │
+    │   ├── export/
+    │   │   └── ExportPanel.tsx         # Modal: JSON, CSV, share URL, session save
+    │   │
+    │   └── ai/
+    │       └── aiService.ts            # explainEquation() — calls /api/explain endpoint
+    │
+    └── __tests__/
+        ├── setup.ts                    # Global test setup (matchMedia, ResizeObserver stubs)
+        ├── equationParser.test.ts      # 13 tests: normalize, extract, parse, buildDefaults
+        ├── simulationEngine.test.ts    # 8 tests: metrics, chart data, edge cases
+        └── derivedValues.test.ts       # 4 tests: intercept, crossings, max/min
+
+Total: 62 source files · 9 CSS modules · 3 test files (25 tests) · 10 documentation files

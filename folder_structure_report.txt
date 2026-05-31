@@ -1,0 +1,116 @@
+FOLDER STRUCTURE REPORT
+Root: D:\TUSHARJHA\WEBDevlpment\EquationPlatform
+================================================================================
+
+📁 EquationPlatform/
+├── 📁 node_modules/  [IGNORED]
+├── 📁 server/
+│   ├── 📁 routes/
+│   │   └── 📘 explain.ts  [TS]  (2.1 KB)
+│   ├── 📁 services/
+│   │   └── 📘 openai.ts  [TS]  (235 B)
+│   ├── 📘 index.ts  [TS]  (887 B)
+│   └── ⚙️ tsconfig.json  [JSON]  (369 B)
+├── 📁 src/
+│   ├── 📁 __tests__/
+│   │   ├── 📘 derivedValues.test.ts  [TS]  (1.1 KB)
+│   │   ├── 📘 equationParser.test.ts  [TS]  (2.5 KB)
+│   │   ├── 📘 setup.ts  [TS]  (666 B)
+│   │   └── 📘 simulationEngine.test.ts  [TS]  (3.2 KB)
+│   ├── 📁 app/
+│   │   ├── 📁 layout/
+│   │   │   ├── 📘 CenterPanel.tsx  [TSX]  (3.5 KB)
+│   │   │   ├── 📘 HistoryPanel.tsx  [TSX]  (5.1 KB)
+│   │   │   ├── 📘 LeftPanel.tsx  [TSX]  (8.3 KB)
+│   │   │   └── 📘 MainLayout.tsx  [TSX]  (558 B)
+│   │   └── 📁 tabs/
+│   │       ├── 📘 AITab.tsx  [TSX]  (8.4 KB)
+│   │       ├── 📘 CompareTab.tsx  [TSX]  (9.2 KB)
+│   │       ├── 📘 LibraryTab.tsx  [TSX]  (13.3 KB)
+│   │       ├── 📘 SimulateTab.tsx  [TSX]  (5.6 KB)
+│   │       └── 📘 WorkflowTab.tsx  [TSX]  (15.0 KB)
+│   ├── 📁 features/
+│   │   ├── 📁 ai/
+│   │   │   └── 📘 aiService.ts  [TS]  (2.2 KB)
+│   │   ├── 📁 equations/
+│   │   │   ├── 📘 equationCompiler.ts  [TS]  (2.5 KB)
+│   │   │   ├── 📘 EquationEditor.tsx  [TSX]  (3.3 KB)
+│   │   │   ├── 📘 equationParser.ts  [TS]  (4.4 KB)
+│   │   │   └── 📘 equationStore.ts  [TS]  (3.9 KB)
+│   │   ├── 📁 export/
+│   │   │   └── 📘 ExportPanel.tsx  [TSX]  (4.2 KB)
+│   │   ├── 📁 results/
+│   │   │   ├── 📘 derivedValues.ts  [TS]  (3.4 KB)
+│   │   │   ├── 📘 MetricCard.tsx  [TSX]  (3.3 KB)
+│   │   │   └── 📘 ResultPanel.tsx  [TSX]  (2.9 KB)
+│   │   ├── 📁 simulation/
+│   │   │   ├── 📁 engine/
+│   │   │   │   └── 📘 waveEngine.ts  [TS]  (5.7 KB)
+│   │   │   ├── 📁 models/
+│   │   │   │   ├── 📘 simulationStore.ts  [TS]  (8.7 KB)
+│   │   │   │   └── 📘 waveStore.ts  [TS]  (1.6 KB)
+│   │   │   ├── 📘 SimulationChart.tsx  [TSX]  (3.9 KB)
+│   │   │   ├── 📘 VariableControl.tsx  [TSX]  (5.4 KB)
+│   │   │   └── 📘 WaveSimulator.tsx  [TSX]  (7.6 KB)
+│   │   ├── 📁 variables/
+│   │   │   └── 📘 VariableSliders.tsx  [TSX]  (4.7 KB)
+│   │   └── 📁 visualization/
+│   │       ├── 📁 graph-types/
+│   │       │   ├── 📘 cartesian.ts  [TS]  (927 B)
+│   │       │   ├── 📘 complexPlane.ts  [TS]  (3.8 KB)
+│   │       │   ├── 📘 contour.ts  [TS]  (1.5 KB)
+│   │       │   ├── 📘 fourier.ts  [TS]  (1.2 KB)
+│   │       │   ├── 📘 heatmap.ts  [TS]  (1.2 KB)
+│   │       │   ├── 📘 mesh3d.ts  [TS]  (2.4 KB)
+│   │       │   ├── 📘 parametric.ts  [TS]  (1.3 KB)
+│   │       │   ├── 📘 polar.ts  [TS]  (1.1 KB)
+│   │       │   ├── 📘 scatter3d.ts  [TS]  (1.8 KB)
+│   │       │   ├── 📘 surface3d.ts  [TS]  (1.6 KB)
+│   │       │   ├── 📘 vectorField.ts  [TS]  (1.9 KB)
+│   │       │   └── 📘 waveform.ts  [TS]  (1.1 KB)
+│   │       ├── 📘 graphEngine.ts  [TS]  (9.2 KB)
+│   │       ├── 📘 GraphRenderer.tsx  [TSX]  (4.5 KB)
+│   │       ├── 📘 graphStore.ts  [TS]  (1.2 KB)
+│   │       ├── 📘 graphTheme.ts  [TS]  (2.1 KB)
+│   │       ├── 📘 graphTypes.ts  [TS]  (4.3 KB)
+│   │       ├── 📘 graphUtils.ts  [TS]  (2.8 KB)
+│   │       └── 📘 uiStore.ts  [TS]  (1.2 KB)
+│   ├── 📁 lib/
+│   │   ├── 📘 exportUtils.ts  [TS]  (2.7 KB)
+│   │   ├── 📘 simulationEngine.ts  [TS]  (3.4 KB)
+│   │   ├── 📘 templates.ts  [TS]  (11.0 KB)
+│   │   └── 📘 useHistory.ts  [TS]  (1.2 KB)
+│   ├── 📁 styles/
+│   │   ├── 🎨 ai-panel.css  [CSS]  (975 B)
+│   │   ├── 🎨 animations.css  [CSS]  (1.8 KB)
+│   │   ├── 🎨 base.css  [CSS]  (920 B)
+│   │   ├── 🎨 compare.css  [CSS]  (837 B)
+│   │   ├── 🎨 controls.css  [CSS]  (5.3 KB)
+│   │   ├── 🎨 graph.css  [CSS]  (1.2 KB)
+│   │   ├── 🎨 panels.css  [CSS]  (1.9 KB)
+│   │   ├── 🎨 simulate.css  [CSS]  (858 B)
+│   │   ├── 🎨 tokens.css  [CSS]  (2.0 KB)
+│   │   ├── 🎨 variables.css  [CSS]  (2.1 KB)
+│   │   └── 🎨 workflow.css  [CSS]  (1.7 KB)
+│   ├── 📁 types/
+│   │   └── 📘 index.ts  [TS]  (3.7 KB)
+│   ├── 📘 App.tsx  [TSX]  (562 B)
+│   ├── 🎨 index.css  [CSS]  (779 B)
+│   ├── 📘 main.tsx  [TSX]  (304 B)
+│   └── 📘 vite-env.d.ts  [TS]  (286 B)
+├── 📝 ARCHITECTURE.md  [MD]  (7.7 KB)
+├── 📝 CONTRIBUTING.md  [MD]  (3.9 KB)
+├── 🌐 index.html  [HTML]  (306 B)
+├── 📝 INSTALLATION.md  [MD]  (2.3 KB)
+├── ⚖️ LICENSE  [NO EXT]  (1.1 KB)
+├── 🔒 package-lock.json  [JSON]  (241.4 KB)
+├── 📦 package.json  [JSON]  (1.4 KB)
+├── 📄 PROJECT_STRUCTURE.txt  [TXT]  (8.8 KB)
+├── 📖 README.md  [MD]  (4.1 KB)
+├── 📝 REQUIREMENTS.md  [MD]  (3.8 KB)
+├── ⚙️ tsconfig.json  [JSON]  (510 B)
+├── 📘 vite.config.ts  [TS]  (196 B)
+└── 📘 vitest.config.ts  [TS]  (487 B)
+
+────────────────────────────────────────────────────────────────────────────────
+Summary: 22 dirs, 85 files, 511.6 KB total

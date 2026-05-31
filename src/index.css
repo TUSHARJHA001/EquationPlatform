@@ -1,0 +1,22 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&family=Outfit:wght@400;600;800&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Outfit", "Inter", sans-serif;
+}
+
+/* Design system modules */
+@import "./styles/tokens.css";
+@import "./styles/base.css";
+@import "./styles/panels.css";
+@import "./styles/controls.css";
+@import "./styles/graph.css";
+@import "./styles/animations.css";
+@import "./styles/simulate.css";
+@import "./styles/variables.css";
+@import "./styles/ai-panel.css";
+@import "./styles/compare.css";
+@import "./styles/workflow.css";

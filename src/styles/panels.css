@@ -1,0 +1,94 @@
+.panel {
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: var(--r-2xl);
+  box-shadow: var(--shadow-lg);
+  backdrop-filter: blur(20px);
+}
+
+.surface-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-xl);
+  box-shadow: var(--shadow-sm);
+  transition:
+    border-color var(--t-fast),
+    box-shadow var(--t-fast);
+}
+
+.surface-card:hover {
+  border-color: var(--border-md);
+  box-shadow: var(--shadow-md);
+}
+
+.surface-subtle {
+  background: var(--bg-subtle);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  border-radius: var(--r-xl);
+}
+
+.surface-input {
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: var(--r-xl);
+}
+
+.metric-card {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--r-2xl);
+  box-shadow: var(--shadow-md);
+  padding: 1.25rem;
+  transition: all var(--t-normal);
+  position: relative;
+  overflow: hidden;
+}
+
+.metric-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    transparent 60%,
+    rgba(34, 211, 238, 0.03)
+  );
+  pointer-events: none;
+}
+
+.metric-card:hover {
+  border-color: var(--border-md);
+  box-shadow: var(--shadow-lg), var(--glow-cyan);
+}
+
+.metric-card.has-error {
+  border-color: rgba(248, 113, 113, 0.25);
+  background: rgba(248, 113, 113, 0.05);
+}
+
+/* Scrollbar */
+.scrollbar-dark {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-md) transparent;
+}
+.scrollbar-dark::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+.scrollbar-dark::-webkit-scrollbar-track {
+  background: transparent;
+}
+.scrollbar-dark::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 4px;
+}
+.scrollbar-dark::-webkit-scrollbar-thumb:hover {
+  background: var(--cyan-dim);
+}
+
+/* Divider */
+.divider {
+  height: 1px;
+  background: var(--border);
+  margin: 0.5rem 0;
+}

@@ -1,0 +1,77 @@
+:root {
+  /* Backgrounds */
+  --bg-app: #0d1117;
+  --bg-panel: rgba(18, 24, 32, 0.96);
+  --bg-elevated: rgba(22, 27, 36, 0.95);
+  --bg-surface: rgba(30, 38, 50, 0.88);
+  --bg-subtle: rgba(40, 50, 65, 0.65);
+  --bg-input: rgba(14, 19, 28, 0.98);
+  --bg-overlay: rgba(8, 12, 18, 0.88);
+
+  /* Text */
+  --text-primary: #e6edf3;
+  --text-secondary: #a8b8c8;
+  --text-muted: #7a8fa0;
+  --text-dim: #4d6070;
+  --text-disabled: #35485a;
+
+  /* Cyan Accent (primary) */
+  --cyan: #22d3ee;
+  --cyan-hover: #38e8ff;
+  --cyan-dim: rgba(34, 211, 238, 0.12);
+  --cyan-glow: rgba(34, 211, 238, 0.18);
+  --cyan-ring: rgba(34, 211, 238, 0.35);
+
+  /* Violet Accent (secondary) */
+  --violet: #818cf8;
+  --violet-dim: rgba(129, 140, 248, 0.12);
+  --violet-glow: rgba(129, 140, 248, 0.18);
+
+  /* Emerald (success/positive) */
+  --emerald: #34d399;
+  --emerald-dim: rgba(52, 211, 153, 0.12);
+
+  /* Amber (warning) */
+  --amber: #fbbf24;
+  --amber-dim: rgba(251, 191, 36, 0.1);
+
+  /* Red (error/danger) */
+  --red: #f87171;
+  --red-dim: rgba(248, 113, 113, 0.12);
+
+  /* Borders */
+  --border: rgba(255, 255, 255, 0.055);
+  --border-md: rgba(255, 255, 255, 0.09);
+  --border-lg: rgba(255, 255, 255, 0.13);
+  --border-cyan: rgba(34, 211, 238, 0.3);
+  --border-focus: rgba(34, 211, 238, 0.45);
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.5);
+  --shadow-xl: 0 28px 64px rgba(0, 0, 0, 0.55);
+  --glow-cyan: 0 0 28px rgba(34, 211, 238, 0.14);
+  --glow-violet: 0 0 28px rgba(129, 140, 248, 0.14);
+
+  /* Radii */
+  --r-sm: 0.4rem;
+  --r-md: 0.75rem;
+  --r-lg: 1rem;
+  --r-xl: 1.25rem;
+  --r-2xl: 1.6rem;
+  --r-3xl: 2rem;
+
+  /* Transitions */
+  --t-fast: 120ms cubic-bezier(0.4, 0, 0.2, 1);
+  --t-normal: 220ms cubic-bezier(0.4, 0, 0.2, 1);
+  --t-slow: 340ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Graph */
+  --graph-grid: rgba(255, 255, 255, 0.038);
+  --graph-axis: rgba(255, 255, 255, 0.085);
+  --graph-zero: rgba(255, 255, 255, 0.07);
+  --graph-tick: #5a7080;
+  --graph-primary: #22d3ee;
+  --graph-second: #818cf8;
+}

@@ -1,0 +1,95 @@
+.variable-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-xl);
+  padding: 0.75rem;
+  transition: border-color var(--t-fast);
+  position: relative;
+  overflow: hidden;
+}
+
+.variable-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(34, 211, 238, 0.02), transparent);
+  pointer-events: none;
+}
+
+.variable-card:hover {
+  border-color: var(--border-md);
+}
+
+.var-name-badge {
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.8rem;
+  font-family: var(--font-mono, monospace);
+  background: linear-gradient(
+    135deg,
+    rgba(34, 211, 238, 0.15),
+    rgba(129, 140, 248, 0.15)
+  );
+  border: 1px solid rgba(34, 211, 238, 0.2);
+  color: var(--cyan);
+  flex-shrink: 0;
+}
+
+.equation-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-xl);
+  padding: 0.875rem;
+  transition: border-color var(--t-fast);
+}
+
+.equation-card:hover {
+  border-color: var(--border-md);
+}
+
+.equation-textarea {
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  color: var(--text-primary);
+  font-family: var(--font-mono, monospace);
+  font-size: 0.85rem;
+  width: 100%;
+  padding: 0.6rem 0.85rem;
+  resize: none;
+  transition:
+    border-color var(--t-fast),
+    box-shadow var(--t-fast);
+  line-height: 1.6;
+}
+.equation-textarea:focus {
+  outline: none;
+  border-color: var(--border-focus);
+  box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.07);
+}
+.equation-textarea.invalid {
+  border-color: rgba(248, 113, 113, 0.35);
+}
+.equation-textarea.invalid:focus {
+  box-shadow: 0 0 0 3px rgba(248, 113, 113, 0.1);
+}
+
+.unit-input {
+  width: 3.5rem;
+  padding: 0.3rem 0.5rem;
+  font-size: 0.75rem;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  color: var(--text-secondary);
+  text-align: center;
+}
+.unit-input:focus {
+  outline: none;
+  border-color: var(--border-focus);
+}
